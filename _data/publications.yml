@@ -10,6 +10,7 @@
   selected: true
   links:
     Paper: https://arxiv.org/abs/2610.27735
+    Code: https://github.com/scaleapi/RSI-Control
 
 - title: Probing the Misaligned Thinking Process of Language Models
   authors: Kaiwen Zhou, Constantin Venhoff, Jonathan Michala, Xin Eric Wang, William Saunders
