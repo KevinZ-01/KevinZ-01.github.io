@@ -22,11 +22,12 @@ title: about
 {% capture bio %}
 I am a Research Scientist at [**Scale AI**](https://scale.com/), working on frontier **AI safety and alignment**. Previously, I was a [MATS](https://www.matsprogram.org/) & [Anthropic](https://www.anthropic.com/) Safety Fellow. I received my Ph.D. from the University of California, Santa Cruz, advised by Prof. [Xin (Eric) Wang](https://eric-xw.github.io/).
 
-Highlights of past research I led:
+Research I have led:
 
-- **Reasoning model safety** — [R1 Safety Eval](https://arxiv.org/abs/2502.12659) (IJCNLP-AACL 2025) and [SafeKey](https://arxiv.org/abs/2505.16186) (EMNLP 2025), two of the first works on the safety of large reasoning models.
-- **Embodied AI safety** — [Multimodal Situational Safety](https://arxiv.org/abs/2410.06172) (ICLR 2025), one of the first works on embodied AI safety.
-- **LLMs for embodied AI** — [ESC](https://arxiv.org/abs/2301.13166) (ICML 2023), one of the first works on LLMs for embodied agents.
+- **AI control & monitoring.** I conducted one of the first studies of safety in recursive self-improvement ([RSI Control](https://arxiv.org/abs/2610.27735)), and explored white-box monitoring of misaligned reasoning ([Misaligned Thinking](https://probe-misalignment.github.io/), ICML 2026 MI Workshop).
+- **Evaluating & improving alignment.** I built safety evaluations for professional-level AI agents ([SafePro](https://arxiv.org/abs/2601.06663)) and, in one of the first works on embodied AI safety, for multimodal agents acting in the physical world ([MSSBench](https://arxiv.org/abs/2410.06172), ICLR 2025). I also developed a training method that strengthens models' safety reasoning ([SafeKey](https://arxiv.org/abs/2505.16186), EMNLP 2025).
+- **Red-teaming.** I built a red-teaming framework for black-box LLM agents, whose distilled 8B red-teamer outperforms the 671B DeepSeek-R1 ([SIRAJ](https://arxiv.org/abs/2510.26037), EACL 2026 Findings).
+- **LLMs for embodied AI.** One of the first works using LLMs for embodied agents ([ESC](https://arxiv.org/abs/2301.13166), ICML 2023).
 {% endcapture %}
 {{ bio | markdownify }}
   </div>
